@@ -9,7 +9,7 @@
 window.SITE = {
   // Link download installer .exe (GitHub Releases). Contoh:
   // 'https://github.com/pasingambar/download/releases/latest/download/PasinGambar-Setup.exe'
-  downloadUrl: 'REPLACE_ME',
+  downloadUrl: 'https://github.com/pasingambar/download/releases/latest/download/PasinGambar-Setup.exe',
 
   // Halaman aplikasi di Microsoft Store (kosongkan '' kalau belum ada → tombolnya disembunyikan).
   storeUrl: '',
@@ -21,7 +21,7 @@ window.SITE = {
   email: 'pasinphotosoftware@gmail.com',
 
   // Skema link aktivasi, harus SAMA dengan `protocol` di src/shared/app-config.ts. Contoh: 'pasingambar'
-  protocol: 'REPLACE_ME',
+  protocol: 'pasingambar',
 
   // HARGA (Rupiah): satu-satunya tempat harga. Aplikasi tidak menampilkan harga, jadi cukup ubah di sini.
   // earlyBird: true -> harga early bird Unlimited yang dipakai (harga normal tampil dicoret).
