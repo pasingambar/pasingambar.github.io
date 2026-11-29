@@ -42,11 +42,11 @@
       'li.all': 'Semua fitur tanpa batas', 'li.batch': 'Banyak file & klik kanan dari folder', 'li.noads': 'Tanpa iklan', 'li.updates': 'Update gratis selamanya',
       'li.seats': '5 atau 10 komputer', 'li.priority': 'Prioritas dukungan WhatsApp', 'li.invoice': 'Invoice/kuitansi atas nama kantor', 'li.org': 'Nama kantor tampil di aplikasi',
       'btn.download': 'Download gratis', 'btn.buy': 'Beli Unlimited', 'btn.bis5': 'Bisnis 5 komputer', 'btn.bis10': 'Bisnis 10 komputer',
-      'price.note': 'Lebih dari 10 komputer, atau ingin bayar lewat transfer bank?', 'price.noteWa': 'Chat WhatsApp',
+      'price.note': 'Lebih dari 10 komputer, atau ada pertanyaan sebelum membeli?', 'price.noteWa': 'Chat WhatsApp',
       'buy.eyebrow': 'Cara upgrade', 'buy.title': 'Dari bayar sampai aktif, kurang dari 5 menit',
       'buy.1t': 'Klik "Beli"', 'buy.1p': 'Di website ini atau di dalam aplikasi (tombol Unlimited).',
-      'buy.2t': 'Bayar', 'buy.2p': 'QRIS, transfer virtual account, atau e-wallet lewat Mayar.',
-      'buy.3t': 'Terima kode', 'buy.3p': 'Kode lisensi dikirim ke WhatsApp atau email Anda.',
+      'buy.2t': 'Bayar', 'buy.2p': 'Pakai QRIS (DANA, GoPay, OVO, ShopeePay, m-banking) atau kirim ke DANA, sesuai nominal yang tertera.',
+      'buy.3t': 'Terima kode', 'buy.3p': 'Konfirmasi lewat WhatsApp, lalu kode lisensi kami kirim ke WhatsApp Anda.',
       'buy.4t': 'Klik & aktif', 'buy.4p': 'Buka link aktivasi di komputer, atau tempel kodenya di aplikasi. Tanpa internet.',
       'ss.eyebrow': 'Panduan install', 'ss.title': 'Muncul "Windows protected your PC"?',
       'ss.lead': 'Itu peringatan standar Windows untuk aplikasi baru yang belum banyak diunduh. Aplikasinya aman, berikut cara melanjutkannya:',
@@ -69,7 +69,7 @@
       'pv.h1': 'File Anda tetap di komputer Anda', 'pv.p1': 'Semua foto, PDF, dan dokumen yang Anda proses diolah langsung di komputer Anda. File tidak pernah diunggah ke server kami atau pihak lain. File asli tidak pernah diubah; aplikasi selalu membuat file baru.',
       'pv.h2': 'Data lisensi', 'pv.p2': 'Kode lisensi berisi nama, email, jenis paket, dan (untuk Bisnis) nama organisasi yang Anda berikan saat membeli. Kode ini disimpan di komputer Anda dan diaktifkan tanpa internet.',
       'pv.h3': 'Koneksi internet', 'pv.p3': 'Aplikasi tidak membutuhkan internet untuk bekerja. Versi Hemat dapat mengambil satu file info kecil (pembaruan versi dan kartu sponsor) dari website kami; pada paket berbayar ini hanya terjadi jika Anda mengizinkannya. File info ini tidak berisi dan tidak mengirim data pribadi atau file Anda. Pada paket berbayar (Unlimited dan Bisnis), saat komputer tersambung internet, aplikasi mengirim satu kali laporan lisensi ke Google Sheets milik kami (diulang hanya jika lisensi di komputer itu diganti), berisi: nomor lisensi (bukan nama atau email Anda), nama komputer, kode acak instalasi, serta versi aplikasi dan Windows. Gunanya hanya untuk mendeteksi satu lisensi yang dibagikan atau dijual ulang ke banyak komputer; lisensi seperti itu dapat kami nonaktifkan. Nama file, isi file, dan lokasi Anda tidak pernah dikirim. Laporan disimpan paling lama 2 tahun.',
-      'pv.h4': 'Pembelian', 'pv.p4': 'Pembayaran diproses oleh Mayar (mayar.id) atau transfer bank langsung. Kami menerima nama, email, dan nomor WhatsApp Anda untuk mengirim kode lisensi dan bukti pembelian, dan tidak membagikannya ke pihak lain.',
+      'pv.h4': 'Pembelian', 'pv.p4': 'Pembayaran dilakukan langsung lewat QRIS atau DANA, lalu dikonfirmasi lewat WhatsApp. Kami menerima nama, email, dan nomor WhatsApp Anda untuk mengirim kode lisensi dan bukti pembelian, dan tidak membagikannya kepada siapa pun.',
       'pv.h5': 'Website ini', 'pv.p5': 'Website ini tidak memakai cookie pelacak atau analitik. Huruf (font) dimuat dari Google Fonts. Kode aktivasi di link aktivasi ada di bagian setelah tanda # sehingga tidak pernah dikirim ke server.',
       'pv.h6': 'Kontak', 'pv.p6': 'Pertanyaan tentang privasi? Hubungi kami:',
       // activate
@@ -77,6 +77,37 @@
       'ac.open': 'Buka aplikasi & aktifkan', 'ac.copy': 'Salin kode', 'ac.copied': 'Tersalin ✓ Tempel di aplikasi dengan Ctrl+V',
       'ac.s1': 'Buka halaman ini di komputer yang sudah terpasang Pasin Gambar (bukan di HP).', 'ac.s2': 'Klik "Buka aplikasi & aktifkan". Kalau browser bertanya, pilih Buka/Izinkan.', 'ac.s3': 'Tidak terbuka? Klik "Salin kode", buka aplikasi, lalu tekan Ctrl+V.',
       'ac.missing': 'Kode aktivasi tidak ditemukan di link ini. Buka lagi link dari pesan pembelian Anda.', 'ac.back': 'Kembali ke beranda',
+      'bp.title': 'Beli Pasin Gambar',
+      'bp.lead': 'Sekali bayar, dipakai selamanya. Bayar pakai QRIS atau DANA, lalu kode lisensi kami kirim lewat WhatsApp.',
+      'bp.fromApp': 'Setelah kode lisensi diterima, buka aplikasi lalu tekan Ctrl+V untuk mengaktifkan.',
+      'bp.s1': 'Pilih paket',
+      'bp.s2': 'Bayar tepat sejumlah',
+      'bp.s3': 'Pilih cara bayar',
+      'bp.s4': 'Konfirmasi lewat WhatsApp',
+      'bp.p.unlimited': 'Unlimited',
+      'bp.p.bisnis5': 'Unlimited Bisnis 5 komputer',
+      'bp.p.bisnis10': 'Unlimited Bisnis 10 komputer',
+      'bp.pf.unlimited': '1 komputer, untuk pribadi',
+      'bp.pf.bisnis5': 'Untuk kantor/tim, 5 komputer',
+      'bp.pf.bisnis10': 'Untuk kantor/tim, 10 komputer',
+      'bp.why': '3 angka terakhir ({code}) adalah <b>kode pesanan</b> Anda, agar kami tahu pembayaran itu milik Anda. Harga {base} + kode pesanan. Mohon jangan dibulatkan.',
+      'bp.copyAmount': 'Salin nominal',
+      'bp.copy': 'Salin',
+      'bp.copied': 'Tersalin ✓',
+      'bp.m.qris': 'Bayar dengan mudah menggunakan QRIS',
+      'bp.m.dana': 'Kirim langsung ke nomor DANA kami',
+      'bp.qrisAlt': 'QRIS Pasin photo untuk pembayaran',
+      'bp.qrisSteps': 'Buka aplikasi pembayaran di HP, lalu pilih Scan / Bayar.|Scan QRIS di atas.|Ketik nominal {amount}, lalu bayar.',
+      'bp.danaTo': 'Kirim ke nomor DANA:',
+      'bp.danaName': 'Atas nama: {name}',
+      'bp.danaSteps': 'Buka aplikasi DANA, pilih Kirim.|Kirim ke nomor DANA di atas.|Ketik nominal {amount}, lalu kirim.',
+      'bp.confirm': 'Sudah bayar? Konfirmasi via WhatsApp',
+      'bp.pickFirst': 'Pilih QRIS atau DANA dulu di langkah 3.',
+      'bp.after': 'Kami cocokkan nominal Anda dengan pembayaran yang masuk, lalu kode lisensi dikirim lewat WhatsApp.',
+      'bp.wa': 'Halo, saya ingin membeli {product}. Saya bayar {amount} lewat {method} (kode pesanan {code}).\nNama: \nEmail: ',
+      'bp.more': 'Lebih dari 10 komputer? Chat kami di WhatsApp',
+      'bp.waMore': 'Halo, saya ingin membeli Unlimited Bisnis untuk lebih dari 10 komputer.\nNama organisasi: \nJumlah komputer: \nNama: \nEmail: ',
+      'bp.closed': 'Pembelian sedang ditutup sementara. Silakan hubungi kami lewat WhatsApp.',
     },
     en: {
       'brand': 'Pasin Photo',
@@ -114,11 +145,11 @@
       'li.all': 'Every feature, no limits', 'li.batch': 'Many files & right-click from folders', 'li.noads': 'No ads', 'li.updates': 'Free updates forever',
       'li.seats': '5 or 10 PCs', 'li.priority': 'Priority WhatsApp support', 'li.invoice': 'Invoice/receipt in the office name', 'li.org': 'Office name shown in the app',
       'btn.download': 'Download free', 'btn.buy': 'Buy Unlimited', 'btn.bis5': 'Business, 5 PCs', 'btn.bis10': 'Business, 10 PCs',
-      'price.note': 'More than 10 PCs, or prefer a bank transfer?', 'price.noteWa': 'Chat on WhatsApp',
+      'price.note': 'More than 10 PCs, or a question before buying?', 'price.noteWa': 'Chat on WhatsApp',
       'buy.eyebrow': 'How to upgrade', 'buy.title': 'From payment to activated in under 5 minutes',
       'buy.1t': 'Click "Buy"', 'buy.1p': 'On this website or inside the app (the Unlimited button).',
-      'buy.2t': 'Pay', 'buy.2p': 'QRIS, virtual account transfer or e-wallet via Mayar.',
-      'buy.3t': 'Get your code', 'buy.3p': 'Your license code arrives on WhatsApp or by email.',
+      'buy.2t': 'Pay', 'buy.2p': 'Use QRIS (DANA, GoPay, OVO, ShopeePay, mobile banking) or send to DANA, for the exact amount shown.',
+      'buy.3t': 'Get your code', 'buy.3p': 'Confirm on WhatsApp, and we send your license code to your WhatsApp.',
       'buy.4t': 'Click & done', 'buy.4p': 'Open the activation link on your PC, or paste the code in the app. No internet needed.',
       'ss.eyebrow': 'Install guide', 'ss.title': 'Seeing "Windows protected your PC"?',
       'ss.lead': "That's Windows' standard warning for new apps that haven't been downloaded many times yet. The app is safe; here's how to continue:",
@@ -140,13 +171,44 @@
       'pv.h1': 'Your files stay on your PC', 'pv.p1': 'Every photo, PDF and document you process is handled directly on your computer. Files are never uploaded to our servers or anyone else. Originals are never changed; the app always writes a new file.',
       'pv.h2': 'License data', 'pv.p2': 'A license code contains the name, email, plan and (for Business) organisation name you gave when buying. It is stored on your PC and activated without the internet.',
       'pv.h3': 'Internet connection', 'pv.p3': 'The app does not need the internet to work. The Free plan may download one small info file (version updates and a sponsor card) from our website; on paid plans this only happens if you allow it. This file contains no personal data and none of your data or files are sent. On paid plans (Unlimited and Business), when the computer is online the app sends a one-time license report to our Google Sheets (sent again only if the license on that computer changes), containing: the license number (not your name or email), the computer name, a random install id, and the app and Windows versions. It is used only to detect one license shared or resold to many computers; such a license may be deactivated. File names, file contents and your location are never sent. Reports are kept for at most 2 years.',
-      'pv.h4': 'Purchases', 'pv.p4': 'Payments are handled by Mayar (mayar.id) or a direct bank transfer. We receive your name, email and WhatsApp number to send your license code and receipt, and we do not share them with anyone.',
+      'pv.h4': 'Purchases', 'pv.p4': 'Payments are made directly by QRIS or DANA and confirmed on WhatsApp. We receive your name, email and WhatsApp number to send your license code and receipt, and we do not share them with anyone.',
       'pv.h5': 'This website', 'pv.p5': 'This website uses no tracking cookies or analytics. Fonts load from Google Fonts. The code in an activation link sits after the # sign, so it is never sent to any server.',
       'pv.h6': 'Contact', 'pv.p6': 'Questions about privacy? Reach us at:',
       'ac.title': 'Activate Pasin Photo', 'ac.lead': 'Thank you for your purchase! One more click.',
       'ac.open': 'Open the app & activate', 'ac.copy': 'Copy code', 'ac.copied': 'Copied ✓ Paste it in the app with Ctrl+V',
       'ac.s1': 'Open this page on the PC where Pasin Photo is installed (not on your phone).', 'ac.s2': 'Click "Open the app & activate". If the browser asks, choose Open/Allow.', 'ac.s3': 'Nothing happened? Click "Copy code", open the app and press Ctrl+V.',
       'ac.missing': 'No activation code in this link. Open the link from your purchase message again.', 'ac.back': 'Back to home',
+      'bp.title': 'Buy Pasin Photo',
+      'bp.lead': 'Pay once, use forever. Pay with QRIS or DANA, and we send your license code on WhatsApp.',
+      'bp.fromApp': 'Once you receive your license code, open the app and press Ctrl+V to activate.',
+      'bp.s1': 'Choose a plan',
+      'bp.s2': 'Pay exactly',
+      'bp.s3': 'Choose how to pay',
+      'bp.s4': 'Confirm on WhatsApp',
+      'bp.p.unlimited': 'Unlimited',
+      'bp.p.bisnis5': 'Unlimited Business 5 PCs',
+      'bp.p.bisnis10': 'Unlimited Business 10 PCs',
+      'bp.pf.unlimited': '1 PC, personal use',
+      'bp.pf.bisnis5': 'For offices/teams, 5 PCs',
+      'bp.pf.bisnis10': 'For offices/teams, 10 PCs',
+      'bp.why': 'The last 3 digits ({code}) are your <b>order code</b>, so we know the payment is yours. Price {base} + order code. Please do not round it.',
+      'bp.copyAmount': 'Copy amount',
+      'bp.copy': 'Copy',
+      'bp.copied': 'Copied ✓',
+      'bp.m.qris': 'Pay easily with QRIS',
+      'bp.m.dana': 'Send directly to our DANA number',
+      'bp.qrisAlt': 'Pasin photo QRIS for payment',
+      'bp.qrisSteps': 'Open a payment app on your phone and choose Scan / Pay.|Scan the QRIS above.|Enter {amount}, then pay.',
+      'bp.danaTo': 'Send to DANA number:',
+      'bp.danaName': 'Account name: {name}',
+      'bp.danaSteps': 'Open the DANA app and choose Send.|Send to the DANA number above.|Enter {amount}, then send.',
+      'bp.confirm': 'Paid? Confirm on WhatsApp',
+      'bp.pickFirst': 'Choose QRIS or DANA in step 3 first.',
+      'bp.after': 'We match your amount with the incoming payment, then send your license code on WhatsApp.',
+      'bp.wa': 'Hello, I would like to buy {product}. I paid {amount} by {method} (order code {code}).\nName: \nEmail: ',
+      'bp.more': 'More than 10 PCs? Chat with us on WhatsApp',
+      'bp.waMore': 'Hello, I would like to buy Unlimited Business for more than 10 PCs.\nOrganisation: \nNumber of PCs: \nName: \nEmail: ',
+      'bp.closed': 'Purchases are temporarily closed. Please contact us on WhatsApp.',
     },
   }
 
@@ -169,6 +231,7 @@
     var m = document.querySelector('meta[name="description"]'); if (m && d['meta.desc'] && document.body.dataset.page === 'home') m.content = d['meta.desc']
     document.querySelectorAll('.lang button').forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.lang === lang)) })
     wireLinks()
+    document.dispatchEvent(new Event('site:lang'))
   }
 
   // Link a button to a config URL; missing URLs show a disabled "Coming soon" state.
@@ -192,9 +255,11 @@
   function wireLinks() {
     document.querySelectorAll('[data-link="download"]').forEach(function (el) { link(el, S.downloadUrl) })
     document.querySelectorAll('[data-link="store"]').forEach(function (el) { if (set(S.storeUrl)) link(el, S.storeUrl); else el.hidden = true })
-    document.querySelectorAll('[data-link="mayar-unlimited"]').forEach(function (el) { link(el, S.mayar && S.mayar.unlimited) })
-    document.querySelectorAll('[data-link="mayar-bisnis5"]').forEach(function (el) { link(el, S.mayar && S.mayar.bisnis5) })
-    document.querySelectorAll('[data-link="mayar-bisnis10"]').forEach(function (el) { link(el, S.mayar && S.mayar.bisnis10) })
+    // Buy buttons -> the buy page with the product preselected (owner, 2026-11-29: QRIS / DANA + WhatsApp).
+    document.querySelectorAll('[data-link^="buy-"]').forEach(function (el) {
+      var k = el.getAttribute('data-link').slice(4)
+      link(el, S.products && S.products[k] && S.payment ? 'beli.html?p=' + k + '&lang=' + lang : '')
+    })
     document.querySelectorAll('[data-link="wa"]').forEach(function (el) {
       var u = wa(lang === 'id' ? 'Halo, saya ingin bertanya tentang ' + T.id.brand + '.' : 'Hi, I have a question about ' + T.en.brand + '.')
       if (u) { el.href = u; el.hidden = false } else el.hidden = true
@@ -203,16 +268,17 @@
     document.querySelectorAll('[data-link="email"]').forEach(function (el) {
       if (set(S.email)) { el.href = 'mailto:' + S.email; el.textContent = S.email; el.hidden = false } else el.hidden = true
     })
-    var p = S.prices || {}
+    var p = S.products || {}
     document.querySelectorAll('[data-price]').forEach(function (el) {
       var k = el.dataset.price
-      if (k === 'unlimited') el.textContent = rp(S.earlyBird ? p.unlimitedEarlyBird : p.unlimited)
-      if (k === 'unlimitedFull') el.textContent = S.earlyBird ? rp(p.unlimited) : ''
-      if (k === 'bisnis5') el.textContent = rp(p.bisnis5)
-      if (k === 'bisnis10') el.textContent = rp(p.bisnis10)
+      var u = p.unlimited || {}
+      if (k === 'unlimited') el.textContent = rp(S.earlyBird && u.earlyBird ? u.earlyBird : u.price)
+      if (k === 'unlimitedFull') el.textContent = S.earlyBird && u.earlyBird ? rp(u.price) : ''
+      if (k === 'bisnis5') el.textContent = rp((p.bisnis5 || {}).price)
+      if (k === 'bisnis10') el.textContent = rp((p.bisnis10 || {}).price)
     })
     document.querySelectorAll('[data-if-wa]').forEach(function (el) { el.hidden = !set(S.whatsapp) })
-    document.querySelectorAll('[data-if-earlybird]').forEach(function (el) { el.hidden = !S.earlyBird })
+    document.querySelectorAll('[data-if-earlybird]').forEach(function (el) { el.hidden = !(S.earlyBird && p.unlimited && p.unlimited.earlyBird) })
     document.querySelectorAll('[data-version]').forEach(function (el) { el.textContent = S.version || '' })
     document.querySelectorAll('[data-year]').forEach(function (el) { el.textContent = new Date().getFullYear() })
   }

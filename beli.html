@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="referrer" content="no-referrer" />
+  <title data-title="bp.title">Beli Pasin Gambar</title>
+  <meta name="description" content="Beli Pasin Gambar Unlimited atau Unlimited Bisnis. Bayar pakai QRIS atau DANA, kode lisensi dikirim lewat WhatsApp." />
+  <meta name="theme-color" content="#07040f" />
+  <link rel="icon" href="assets/img/logo.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Exo+2:wght@300&display=swap" />
+  <link rel="stylesheet" href="assets/site.css" />
+</head>
+<body data-page="buy">
+  <canvas id="stars" aria-hidden="true"></canvas>
+  <header class="nav">
+    <div class="wrap">
+      <a class="brand" href="index.html"><img src="assets/img/logo.svg" alt="" width="30" height="30" /><span data-i18n="brand">Pasin Gambar</span></a>
+      <div class="lang" role="group" aria-label="Bahasa / Language" style="margin-left:auto">
+        <button type="button" data-lang="id" aria-pressed="true">ID</button>
+        <button type="button" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="page">
+    <div class="wrap">
+      <div class="panel wide" id="buy">
+        <h1 data-i18n="bp.title">Beli Pasin Gambar</h1>
+        <p class="muted" data-i18n="bp.lead"></p>
+        <p class="from-app" id="from-app" hidden data-i18n="bp.fromApp"></p>
+
+        <!-- 1. Product -->
+        <h2 class="bstep"><span>1</span><b data-i18n="bp.s1">Pilih paket</b></h2>
+        <div class="choices" id="products" role="radiogroup"></div>
+
+        <!-- 2. Exact amount with the unique 3-digit order code -->
+        <h2 class="bstep"><span>2</span><b data-i18n="bp.s2">Bayar tepat sejumlah</b></h2>
+        <div class="amount-box">
+          <div class="amount" id="amount" data-testid="amount">Rp 0</div>
+          <button type="button" class="mini" id="copy-amount" data-i18n="bp.copyAmount">Salin nominal</button>
+          <p class="muted small" id="code-why"></p>
+        </div>
+
+        <!-- 3. Payment method -->
+        <h2 class="bstep"><span>3</span><b data-i18n="bp.s3">Pilih cara bayar</b></h2>
+        <div class="choices methods" id="methods" role="radiogroup"></div>
+        <div class="pay-detail" id="detail-qris" hidden>
+          <img class="qris" id="qris-img" alt="" width="320" height="450" />
+          <ol class="muted small" id="qris-steps"></ol>
+        </div>
+        <div class="pay-detail" id="detail-dana" hidden>
+          <p class="muted small" data-i18n="bp.danaTo">Kirim ke nomor DANA:</p>
+          <div class="dana-row"><span class="dana-number" id="dana-number"></span><button type="button" class="mini" id="copy-dana" data-i18n="bp.copy">Salin</button></div>
+          <p class="muted small" id="dana-name" hidden></p>
+          <ol class="muted small" id="dana-steps"></ol>
+        </div>
+
+        <!-- 4. Confirm on WhatsApp -->
+        <h2 class="bstep"><span>4</span><b data-i18n="bp.s4">Konfirmasi lewat WhatsApp</b></h2>
+        <a class="btn btn-wa" id="confirm" aria-disabled="true" target="_blank" rel="noopener"><span data-i18n="bp.confirm">Sudah bayar? Konfirmasi via WhatsApp</span></a>
+        <p class="muted small" id="confirm-hint" data-i18n="bp.pickFirst"></p>
+        <p class="muted small" data-i18n="bp.after"></p>
+        <p class="small"><a id="more" target="_blank" rel="noopener" data-i18n="bp.more">Lebih dari 10 komputer? Chat kami di WhatsApp</a></p>
+      </div>
+
+      <div class="panel" id="closed" hidden>
+        <h1 data-i18n="bp.title">Beli Pasin Gambar</h1>
+        <p class="muted" data-i18n="bp.closed"></p>
+        <a class="btn btn-ghost" href="index.html" data-i18n="ac.back">Kembali ke beranda</a>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div class="jt" aria-label="JT soft"><svg viewBox="4 4 32 32"><path d="M15 7H33M15 7V33H7M24 7V33"/></svg><span>soft</span></div>
+      <nav><a href="index.html" data-i18n="brand">Pasin Gambar</a><a href="privacy.html" data-i18n="foot.privacy">Kebijakan privasi</a><a data-link="wa" data-wa-label target="_blank" rel="noopener">WhatsApp</a><a data-link="email"></a></nav>
+      <div>&copy; <span data-year>2026</span> JT soft</div>
+    </div>
+  </footer>
+
+  <script src="assets/config.js"></script>
+  <script src="assets/site.js"></script>
+  <script src="assets/buy.js"></script>
+</body>
+</html>
