@@ -61,7 +61,7 @@
           </div>
           <div class="trust">
             <span><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg><span data-i18n="trust.offline">File tidak pernah diunggah ke server kami</span></span>
-            <span><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg><span data-i18n="trust.noNet">Semua file tetap bisa diproses walau komputermu tidak terhubung ke internet</span></span>
+            <span><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg><span data-i18n="trust.noNet">Install sekali, pakai selamanya walaupun tanpa internet</span></span>
             <span><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg><span data-i18n="trust.original">File asli tidak diubah</span></span>
             <span><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg><span data-i18n="trust.free">Gratis untuk dipakai</span></span>
           </div>
@@ -123,6 +123,11 @@
         <span class="eyebrow" data-i18n="price.eyebrow">Harga</span>
         <h2 data-i18n="price.title"></h2>
         <p class="lead" data-i18n="price.lead"></p>
+        <div class="values">
+          <div class="value"><div class="ic"><svg viewBox="0 0 24 24"><path d="M4 9h13v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z"/><path d="M17 11h1.5a2.5 2.5 0 0 1 0 5H17M8 3v3M12 3v3"/></svg></div><h3 data-i18n="val.1t"></h3><p data-i18n="val.1p"></p></div>
+          <div class="value"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 21s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.6-7 10-7 10z"/></svg></div><h3 data-i18n="val.2t"></h3><p data-i18n="val.2p"></p></div>
+          <div class="value"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.5 6.7 19.4l1.2-6L3.4 9.3l6-.7z"/></svg></div><h3 data-i18n="val.3t"></h3><p data-i18n="val.3p"></p></div>
+        </div>
         <div class="plans" style="text-align:left">
           <div class="plan">
             <h3 data-i18n="plan.hemat">Hemat</h3>
@@ -163,6 +168,36 @@
               <a class="btn btn-ghost" data-link="buy-bisnis5"><span data-label><span data-i18n="btn.bis5">Bisnis 5 komputer</span> · <span data-price="bisnis5"></span></span></a>
               <a class="btn btn-ghost" data-link="buy-bisnis10"><span data-label><span data-i18n="btn.bis10">Bisnis 10 komputer</span> · <span data-price="bisnis10"></span></span></a>
             </div>
+          </div>
+        </div>
+        <div class="compare">
+          <h3 data-i18n="cmp.title">Bandingkan paket</h3>
+          <p class="lead" data-i18n="cmp.lead"></p>
+          <div class="cmp-scroll">
+          <table class="cmp">
+            <thead><tr><th scope="col" data-i18n="cmp.feature">Fitur</th><th scope="col" data-i18n="plan.hemat">Hemat</th><th scope="col" class="hl" data-i18n="plan.unl">Unlimited</th><th scope="col" data-i18n="plan.bis">Unlimited Bisnis</th></tr></thead>
+            <tbody>
+            <tr class="grp"><th colspan="4" scope="colgroup" data-i18n="cmp.g1"></th></tr>
+            <tr><th scope="row" data-i18n="cmp.compress"></th><td><svg class="ck" viewBox="0 0 24 24" aria-label="✓"><path d="M20 6 9 17l-5-5"/></svg></td><td class="hl"><svg class="ck" viewBox="0 0 24 24" aria-label="✓"><path d="M20 6 9 17l-5-5"/></svg></td><td><svg class="ck" viewBox="0 0 24 24" aria-label="✓"><path d="M20 6 9 17l-5-5"/></svg></td></tr>
+            <tr><th scope="row" data-i18n="cmp.convert"></th><td><svg class="ck" viewBox="0 0 24 24" aria-label="✓"><path d="M20 6 9 17l-5-5"/></svg></td><td class="hl"><svg class="ck" viewBox="0 0 24 24" aria-label="✓"><path d="M20 6 9 17l-5-5"/></svg></td><td><svg class="ck" viewBox="0 0 24 24" aria-label="✓"><path d="M20 6 9 17l-5-5"/></svg></td></tr>
+            <tr><th scope="row" data-i18n="cmp.offline"></th><td><svg class="ck" viewBox="0 0 24 24" aria-label="✓"><path d="M20 6 9 17l-5-5"/></svg></td><td class="hl"><svg class="ck" viewBox="0 0 24 24" aria-label="✓"><path d="M20 6 9 17l-5-5"/></svg></td><td><svg class="ck" viewBox="0 0 24 24" aria-label="✓"><path d="M20 6 9 17l-5-5"/></svg></td></tr>
+            <tr><th scope="row" data-i18n="cmp.original"></th><td><svg class="ck" viewBox="0 0 24 24" aria-label="✓"><path d="M20 6 9 17l-5-5"/></svg></td><td class="hl"><svg class="ck" viewBox="0 0 24 24" aria-label="✓"><path d="M20 6 9 17l-5-5"/></svg></td><td><svg class="ck" viewBox="0 0 24 24" aria-label="✓"><path d="M20 6 9 17l-5-5"/></svg></td></tr>
+            <tr class="grp"><th colspan="4" scope="colgroup" data-i18n="cmp.g2"></th></tr>
+            <tr><th scope="row" data-i18n="cmp.batch"></th><td><span class="txt" data-i18n="cmp.try"></span></td><td class="hl"><svg class="ck" viewBox="0 0 24 24" aria-label="✓"><path d="M20 6 9 17l-5-5"/></svg></td><td><svg class="ck" viewBox="0 0 24 24" aria-label="✓"><path d="M20 6 9 17l-5-5"/></svg></td></tr>
+            <tr><th scope="row" data-i18n="cmp.merge"></th><td><span class="txt" data-i18n="cmp.try"></span></td><td class="hl"><svg class="ck" viewBox="0 0 24 24" aria-label="✓"><path d="M20 6 9 17l-5-5"/></svg></td><td><svg class="ck" viewBox="0 0 24 24" aria-label="✓"><path d="M20 6 9 17l-5-5"/></svg></td></tr>
+            <tr><th scope="row" data-i18n="cmp.stamp"></th><td><span class="txt" data-i18n="cmp.try"></span></td><td class="hl"><svg class="ck" viewBox="0 0 24 24" aria-label="✓"><path d="M20 6 9 17l-5-5"/></svg></td><td><svg class="ck" viewBox="0 0 24 24" aria-label="✓"><path d="M20 6 9 17l-5-5"/></svg></td></tr>
+            <tr><th scope="row" data-i18n="cmp.editor"></th><td><span class="txt" data-i18n="cmp.tryEach"></span></td><td class="hl"><svg class="ck" viewBox="0 0 24 24" aria-label="✓"><path d="M20 6 9 17l-5-5"/></svg></td><td><svg class="ck" viewBox="0 0 24 24" aria-label="✓"><path d="M20 6 9 17l-5-5"/></svg></td></tr>
+            <tr><th scope="row" data-i18n="cmp.extract"></th><td><span class="txt" data-i18n="cmp.try"></span></td><td class="hl"><svg class="ck" viewBox="0 0 24 24" aria-label="✓"><path d="M20 6 9 17l-5-5"/></svg></td><td><svg class="ck" viewBox="0 0 24 24" aria-label="✓"><path d="M20 6 9 17l-5-5"/></svg></td></tr>
+            <tr><th scope="row" data-i18n="cmp.rightclick"></th><td><span class="no" aria-label="—">—</span></td><td class="hl"><svg class="ck" viewBox="0 0 24 24" aria-label="✓"><path d="M20 6 9 17l-5-5"/></svg></td><td><svg class="ck" viewBox="0 0 24 24" aria-label="✓"><path d="M20 6 9 17l-5-5"/></svg></td></tr>
+            <tr><th scope="row" data-i18n="cmp.noads"></th><td><span class="no" aria-label="—">—</span></td><td class="hl"><svg class="ck" viewBox="0 0 24 24" aria-label="✓"><path d="M20 6 9 17l-5-5"/></svg></td><td><svg class="ck" viewBox="0 0 24 24" aria-label="✓"><path d="M20 6 9 17l-5-5"/></svg></td></tr>
+            <tr class="grp"><th colspan="4" scope="colgroup" data-i18n="cmp.g3"></th></tr>
+            <tr><th scope="row" data-i18n="cmp.seats"></th><td><span class="txt" data-i18n="cmp.seats1"></span></td><td class="hl"><span class="txt" data-i18n="cmp.seats1"></span></td><td><span class="txt" data-i18n="cmp.seatsMany"></span></td></tr>
+            <tr><th scope="row" data-i18n="cmp.invoice"></th><td><span class="no" aria-label="—">—</span></td><td class="hl"><span class="no" aria-label="—">—</span></td><td><svg class="ck" viewBox="0 0 24 24" aria-label="✓"><path d="M20 6 9 17l-5-5"/></svg></td></tr>
+            <tr><th scope="row" data-i18n="cmp.priority"></th><td><span class="no" aria-label="—">—</span></td><td class="hl"><span class="no" aria-label="—">—</span></td><td><svg class="ck" viewBox="0 0 24 24" aria-label="✓"><path d="M20 6 9 17l-5-5"/></svg></td></tr>
+            <tr><th scope="row" data-i18n="cmp.org"></th><td><span class="no" aria-label="—">—</span></td><td class="hl"><span class="no" aria-label="—">—</span></td><td><svg class="ck" viewBox="0 0 24 24" aria-label="✓"><path d="M20 6 9 17l-5-5"/></svg></td></tr>
+            </tbody>
+            <tfoot><tr><th scope="row" data-i18n="cmp.price">Harga</th><td><b data-i18n="plan.free">Gratis</b></td><td class="hl"><b data-price="unlimited"></b><small data-i18n="cmp.once"></small></td><td><small data-i18n="cmp.from"></small> <b data-price="bisnis5"></b></td></tr></tfoot>
+          </table>
           </div>
         </div>
         <p class="note" data-if-wa><span data-i18n="price.note"></span> <a data-link="wa" target="_blank" rel="noopener" data-i18n="price.noteWa">Chat WhatsApp</a></p>
