@@ -13,14 +13,13 @@ Dwibahasa Indonesia/Inggris (tombol **ID | EN** di kanan atas). Tidak butuh serv
 | `assets/site.css`, `assets/site.js` | Tampilan dan teks dua bahasa |
 | `assets/img/` | Gambar (dibuat dari `docs/brand/marketing/`) |
 
-## Langkah upload ke GitHub Pages
-1. Buat akun/organisasi GitHub, misalnya `pasingambar`.
-2. Buat repository **publik** bernama persis `pasingambar.github.io`.
-3. Di halaman repo, klik **Add file → Upload files**, lalu seret **isi** folder `website/` ini
-   (file `index.html` harus berada di paling atas repo, bukan di dalam folder).
-4. Klik **Commit changes**.
-5. Buka **Settings → Pages**, pastikan *Source* = **Deploy from a branch**, branch = `main`, folder = `/ (root)`.
-6. Tunggu 1–2 menit, lalu buka `https://pasingambar.github.io`.
+## Hosting (sejak 7 Des 2026)
+- **Utama:** `https://pasinphoto.web.id`, di VPS Tencent Lighthouse (nginx + HTTPS Let's Encrypt), file di
+  `/var/www/pasinphoto.web.id`. DNS di DomaiNesia: record A `@` dan `www` ke IP VPS.
+- **Cadangan wajib:** `https://pasingambar.github.io` (repo `pasingambar/pasingambar.github.io`) tetap diperbarui, karena
+  aplikasi 1.0.0–1.0.2 membaca `feed.json` dan `api.json` dari sana. Jangan pasang custom domain di repo itu
+  (GitHub akan mengalihkan ke domain lain dan feed di aplikasi lama berhenti).
+- **Deploy keduanya sekaligus:** `bash tools/deploy-website.sh` (butuh akses SSH ke VPS dan `gh`/git ke GitHub).
 
 ## Sebelum/sesudah upload: isi `assets/config.js`
 Tombol yang alamatnya masih `REPLACE_ME` otomatis tampil **"Segera hadir"** dan tidak bisa diklik,
