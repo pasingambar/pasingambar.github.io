@@ -43,5 +43,5 @@ window.SITE = {
   },
 
   // Versi terbaru yang ditampilkan di website.
-  version: '1.0.2',
+  version: '1.0.3',
 }
